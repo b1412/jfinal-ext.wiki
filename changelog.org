@@ -2,14 +2,15 @@
 
 * bug fix
 
-- 1 修复AutoControllerRegist路由自动注册ControllerBind注解配置无效的问题。
+**  修复AutoControllerRegist路由自动注册ControllerBind注解配置无效的问题。
 
 * new feature
-- 1 将所有的System.out.println 替换为jfinal的logger，需要jfinal-1.1.4以上的版本支持。
-- 2 新增jfinal的简单测试框架，支持对Controller进行测试。
-- 3 新增RenderingTimeHandler ，计算页面render的时间，参考 http://www.oschina.net/question/173052_62229 。
-- 4 新增FreeMarkerXMLRender,利用freemaker生成xml，可用于server开发，参考 http://my.oschina.net/alvinte/blog/69030 。
-- 5 新增 ExcelRender ，通过list数据生成excel,支持的数据类型为map ,record , model。
-- 6 新增AmChartsRener,对AmCharts报表工具进行了简单的封装。
-- 7 调整QuartzPlugin的quzrtz依赖，支持1.x版本的quartz。
-- 8 AutoTableBindPlugin新增addJars(String jarNames)和addJars(String [] jarsName）方法。
+
+** 将所有的System.out.println 替换为jfinal的logger，需要jfinal-1.1.4以上的版本支持。
+** 新增jfinal的简单测试框架，支持对Controller进行测试。
+** 新增RenderingTimeHandler ，计算页面render的时间，参考 http://www.oschina.net/question/173052_62229 。
+** 新增FreeMarkerXMLRender,利用freemaker生成xml，可用于server开发，参考 http://my.oschina.net/alvinte/blog/69030 。
+** 新增 ExcelRender ，通过list数据生成excel,支持的数据类型为map ,record , model。
+** 新增AmChartsRener,对AmCharts报表工具进行了简单的封装。
+** 调整QuartzPlugin的quzrtz依赖，支持1.x版本的quartz。
+** AutoTableBindPlugin新增addJars(String jarNames)和addJars(String [] jarsName）方法。
