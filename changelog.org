@@ -14,3 +14,17 @@
 6. 新增AmChartsRener,对AmCharts报表工具进行了简单的封装。
 7. 调整QuartzPlugin的quzrtz依赖，支持1.x版本的quartz。
 8. AutoTableBindPlugin新增addJars(String jarNames)和addJars(String [] jarsName）方法。
+
+2012-12-17 1.2 release
+
+ new feature
+
+
+1. util下新增jfinal的eclipse代码片段模板
+2. 新增csvRender
+3. AutoTableBindPlugin 新增INameStyle,支持灵活的自定义命名风格扩展
+4. ConfigPlugin强化，支持自动加载更新之后的配置文件，新增exclude忽略不加载的配置文件，支持配置文件后缀名设置
+5. 新增MockServletContext替换mockito.
+6. 重构所有扩展到com.jfinal.ext下面，便于和jfinal在源码级别整合。
+7. 升级jfinal到1.1.6.
+8. doc下新增说明文档
