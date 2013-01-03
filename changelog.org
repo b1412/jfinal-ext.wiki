@@ -1,4 +1,3 @@
-
 2012-10-25 1.1 release
 
 * bug fix
@@ -38,4 +37,5 @@
 4. AutoBindRoutes 新增addJar系列方法，支持扫描jar中的Controller。
 5. AutoBindRoutes 新增addExcludeClass系列方法，过滤不想被自动注册的Controller。
 6. AutoBindRoutes 新增setAutoScan（boolean ）方法，设置为false时只注册controller上有controllerbind注解的类。
-7. 新增JfinalKit工具类,通过反射在外部获取jfinal框架组件，如实现在外部重启plugin。（此工具请慎用，非特殊需要尽量不使用）。
+7. ConfigPlugin 支持中文key和中文value
+8. 新增JfinalKit工具类,通过反射在外部获取jfinal框架组件，如实现在外部重启plugin。（此工具请慎用，非特殊需要尽量不使用）。
