@@ -17,8 +17,7 @@
 
 2012-12-17 1.2 release
 
- new feature
-
+* new feature
 
 1. util下新增jfinal的eclipse代码片段模板
 2. 新增csvRender
