@@ -39,3 +39,13 @@
 6. AutoBindRoutes 新增setAutoScan（boolean ）方法，设置为false时只注册controller上有controllerbind注解的类。
 7. ConfigPlugin 支持中文key和中文value
 8. 新增JfinalKit工具类,通过反射在外部获取jfinal框架组件，如实现在外部重启plugin。（此工具请慎用，非特殊需要尽量不使用）。
+
+2013-3-25 1.4 release
+* bug fix
+1. 修复SimpleNameStyles的upunderline和lowerunderlin的映射表明会以_开头的bug 
+2. 修复con4jplugin 启动的bug 
+* new feature
+1. 完善ControllerTestCase, 支持url查询参数
+2. 新增MongodbPlugin,nosql支持
+* other
+1 删除废弃的TableNameStyle
