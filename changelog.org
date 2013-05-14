@@ -49,3 +49,12 @@
 2. 新增MongodbPlugin,nosql支持
 * other
 1 删除废弃的TableNameStyle
+
+
+2013-5-15 2.1 release
+* new feature
+1. 新增ExceptionInterceptor统一异常处理
+2. 新增I18nInterceptor 国际化拦截器
+* improvment
+1 重构ControllerTestCase,增加Config的范型配置，重构api支持链式调用 
+2 QuartzPlugin和Cron4jPlugin 新增add()方法用于任务的添加。
