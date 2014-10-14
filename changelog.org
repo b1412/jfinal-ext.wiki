@@ -74,10 +74,11 @@ eg: PoiRender.me(data).fileName("your_file_name.xls").headers(headers).cellWidth
 
 2014-10-31
 * improvment
-1 支持jfinal1.6+,多数据源支持
+1. 支持jfinal1.6+,多数据源支持
 
 * new feature
-1 简化查询拦截器 PageInfoInterceptor（不支持表关联）。
-2 新增redisplugin，提供JedisKit简化操作工具和简单的消息队列功能
+1. 简化查询拦截器 PageInfoInterceptor（不支持表关联）。
+2. 新增redisplugin，提供JedisKit简化操作工具和简单的消息队列功能
+3. SysInterceptor 系统日志拦截器,ActionReport的人性化版本，用于后台管理系统的日志记录
 * bug fix
 1 修复ConfigPlugin 加载多文件覆盖问题
