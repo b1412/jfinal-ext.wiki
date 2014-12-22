@@ -72,7 +72,7 @@ eg: PoiRender.me(data).fileName("your_file_name.xls").headers(headers).cellWidth
 1. ModelKit新增Model批量保存方法:batchSave(List<? extends Model> data, int batchSize) 
 2 新增 AddHeaderHandler和CacheControlHeaderHandler 
 
-2014-10-16
+2014-10-16 3.1.2
 * improvment
 1. 支持jfinal1.6+,多数据源支持
 * new feature
@@ -80,3 +80,13 @@ eg: PoiRender.me(data).fileName("your_file_name.xls").headers(headers).cellWidth
 2. 新增SysInterceptor 系统日志拦截器,ActionReport的人性化版本，用于后台管理系统的日志记录
 * bug fix
 1 修复ConfigPlugin 加载多文件覆盖问题
+
+2015-01-01
+* improvment
+1 Quartzplugin 兼容quartz 1.X 和 2.X 两大版本
+2 PoiRender支持导出多sheets 
+3 PoiRender支持excel2003和2007两大版本
+4 PoiRender导出2003版超过65535条记录自动转化为多个sheet导出
+* new feature
+1 新增 ExcelUploadInterceptor  ,上传excel文件,读取数据存入Model.
+
