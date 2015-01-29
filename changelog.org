@@ -83,10 +83,12 @@ eg: PoiRender.me(data).fileName("your_file_name.xls").headers(headers).cellWidth
 
 2015-01-01
 * improvment
-1 Quartzplugin 兼容quartz 1.X 和 2.X 两大版本
-2 PoiRender支持导出多sheets 
-3 PoiRender支持excel2003和2007两大版本
-4 PoiRender导出2003版超过65535条记录自动转化为多个sheet导出
+1. Quartzplugin 兼容quartz 1.X 和 2.X 两大版本
+2. Quartzplugin 支持原生quartz.properties配置文件
+3. PoiRender支持导出多sheet导出,可配置不同的header,column 
+4. PoiRender兼容excel2003和2007两大版本
+5. PoiRender导出2003版单sheet时超过65535条记录自动转化为多个sheet导出
+
 * new feature
-1 新增 ExcelUploadInterceptor  ,上传excel文件,读取数据存入Model.
+1 新增 ExcelUploadInterceptor 支持excel导入持久化,上传excel文件,读取数据存入Model.
 
