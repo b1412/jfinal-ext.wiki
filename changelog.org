@@ -89,8 +89,6 @@ eg: PoiRender.me(data).fileName("your_file_name.xls").headers(headers).cellWidth
 4. PoiRender兼容excel2003和2007两大版本
 5. PoiRender导出2003版单sheet时超过65535条记录自动转化为多个sheet导出
 6. AutoTableBindPlugin增加libDir和classpath配置，解决maven/gradle项目开发过程中jar包存在中心库的情况．
-* new feature
-1 新增 ExcelUploadInterceptor 支持excel导入持久化,上传excel文件,读取数据存入Model.
 
 * bug fix
 1 AutotableBindPlugin中多数据源支持扫描包addScanPackages 在win下索引越界问题
